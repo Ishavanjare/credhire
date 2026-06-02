@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #0f172a;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-buttons button {
+  margin-left: 15px;
+  padding: 10px 18px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.login {
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.register {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.hero {
+  margin-top: 120px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: gray;
+}
+
+.form-container{
+  width:350px;
+  margin:80px auto;
+  display:flex;
+  flex-direction:column;
+}
+
+.form-container input,
+.form-container select{
+  margin:10px 0;
+  padding:10px;
+  font-size:14px;
+}
+
+.wallet{
+  background:#e5e5e5;
+}
+
+.register-btn,
+.login-btn{
+  padding:12px;
+  background:#3b82f6;
+  color:white;
+  border:none;
+  border-radius:6px;
+}
